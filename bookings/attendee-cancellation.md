@@ -2,7 +2,7 @@
 product: nemtly-booking
 section: bookings
 audience: user
-plugin_version: 2.6.0
+plugin_version: 2.6.1
 ---
 
 # Attendee Self-Cancellation
@@ -28,12 +28,14 @@ An attendee can only cancel bookings made with the email address they signed in 
 
 ## Settings
 
+Go to **Nemtly Booking → Settings → Cancel & Reschedule**.
+
 | Setting | Default | What it controls |
 |---------|---------|------------------|
-| `cancellation_allowed` | Off | Whether attendees see the Cancel button at all. |
-| `cancellation_deadline` | 24 hours | How many hours before the start time cancellation stops being available. |
+| Allow attendees to cancel | Off | Whether attendees see the Cancel button at all. |
+| Cancellation deadline (hours) | 24 hours | How many hours before the start time cancellation stops being available. |
 
-These are global: they apply to every event. There is no toggle on the Settings page, so cancellation stays off until `cancellation_allowed` is enabled through the settings API.
+These are global: they apply to every event.
 
 ## Not included
 
