@@ -7,14 +7,17 @@ plugin_version: 2.6.0
 
 # Google Calendar Sync
 
-_What this covers: how Nemtly Booking's built-in two-way Google Calendar sync works, how to set it up, and how to fix common problems._
+_What this covers: how Nemtly Booking's built-in Google Calendar sync works, how to set it up, and how to fix common problems._
 
-## What two-way sync does
+## What sync does
 
-Nemtly Booking includes **built-in two-way Google Calendar sync** — no add-on or extra purchase required (many competing plugins charge extra for this). Once connected, sync happens automatically in the background:
+Nemtly Booking includes **built-in Google Calendar sync** — no add-on or extra purchase required (many competing plugins charge extra for this). Once connected, sync happens automatically in the background:
 
 - When a booking is **confirmed** in Nemtly, it automatically appears on your Google Calendar.
+- When a booking is **rescheduled** in Nemtly, the matching Google Calendar event moves to the new time.
 - When a booking is **cancelled** in Nemtly, the matching Google Calendar event is removed automatically.
+
+Sync goes one way, from Nemtly to Google. Events you add directly in Google Calendar don't block booking times in Nemtly, so keep your availability in Nemtly up to date.
 
 Set it up once and it keeps working without any manual effort.
 
@@ -61,6 +64,7 @@ That is it — sync runs automatically from this point on.
 | Action in Nemtly | What happens in Google Calendar |
 |---|---|
 | Booking confirmed | Event created automatically |
+| Booking rescheduled | Event moved to the new time |
 | Booking cancelled | Event removed automatically |
 
 <!-- screenshot: Example of a confirmed booking appearing on a Google Calendar grid -->
