@@ -65,6 +65,9 @@ Nemtly Booking includes, with no paid add-ons:
 - [Webhooks and Test Mode](payments/stripe-webhooks-test-mode.md)
 - [Offline and Manual Payments](payments/offline-manual-payments.md)
 - [Refunds and Failed Payments](payments/refunds-failed-payments.md)
+- [Coupons](payments/coupons.md)
+- [Deposits and Balance Payments](payments/deposits.md)
+- [Tax and Invoices](payments/tax-and-invoices.md)
 
 ### Notifications
 - [Confirmation and Reminder Emails](notifications/confirmation-and-reminder-emails.md)
@@ -72,6 +75,11 @@ Nemtly Booking includes, with no paid add-ons:
 
 ### Integrations
 - [Google Calendar Sync](integrations/google-calendar-sync.md)
+- [Block Busy Times from Google Calendar](integrations/google-busy-times.md)
+- [Google Meet Links](integrations/google-meet-links.md)
+
+### Staff
+- [Team Panel for Staff and Managers](staff/team-panel.md)
 
 ### Troubleshooting
 - [Common Issues](troubleshooting/common-issues.md)

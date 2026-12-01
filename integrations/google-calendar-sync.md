@@ -2,7 +2,7 @@
 product: nemtly-booking
 section: integrations
 audience: user
-plugin_version: 2.6.0
+plugin_version: 2.7.0
 ---
 
 # Google Calendar Sync
@@ -17,7 +17,7 @@ Nemtly Booking includes **built-in Google Calendar sync** — no add-on or extra
 - When a booking is **rescheduled** in Nemtly, the matching Google Calendar event moves to the new time.
 - When a booking is **cancelled** in Nemtly, the matching Google Calendar event is removed automatically.
 
-Sync goes one way, from Nemtly to Google. Events you add directly in Google Calendar don't block booking times in Nemtly, so keep your availability in Nemtly up to date.
+Events you add directly in Google Calendar don't change your Nemtly bookings. To stop customers booking times you're busy in Google, turn on [busy times](google-busy-times.md). Staff can also connect their own Google Calendar, and [Google Meet links](google-meet-links.md) can be added to online events.
 
 Set it up once and it keeps working without any manual effort.
 
