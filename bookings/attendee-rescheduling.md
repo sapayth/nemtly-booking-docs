@@ -2,7 +2,7 @@
 product: nemtly-booking
 section: bookings
 audience: user
-plugin_version: 2.6.0
+plugin_version: 2.6.1
 ---
 
 # Attendee Self-Rescheduling
@@ -35,7 +35,7 @@ Rescheduling never changes the staff member, the event or the price.
 
 ## Settings
 
-Go to **Nemtly Booking → Settings → Rescheduling**.
+Go to **Nemtly Booking → Settings → Cancel & Reschedule**.
 
 | Setting | Default | What it controls |
 |---------|---------|------------------|

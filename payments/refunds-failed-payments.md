@@ -2,18 +2,22 @@
 product: nemtly-booking
 section: payments
 audience: user
-plugin_version: 2.6.0
+plugin_version: 2.7.0
 ---
 
 # Refunds and Failed Payments
 
-_What this covers: how to issue refunds (via Stripe), how to confirm they appear in Nemtly, and what happens when a payment fails._
+_What this covers: how to issue refunds, how to confirm they appear in Nemtly, and what happens when a payment fails._
 
-## How refunds work
+## Refund from Nemtly
 
-Refunds are issued from your **Stripe Dashboard**, not from inside WordPress. Stripe is the source of truth for all money movement. Nemtly does not push refunds outward — it receives the result.
+Open the payment in **Nemtly Booking → Payments** and click **Refund**. Refund all of it, or type a smaller amount. The money goes back through Stripe, and the booking stays as it is.
 
-The flow is:
+Card payments can also be refunded automatically when a customer cancels. See the **Refund on cancellation** setting in [Attendee Self-Cancellation](../bookings/attendee-cancellation.md).
+
+## Refund from the Stripe Dashboard
+
+You can also refund in Stripe. Nemtly picks the refund up through the webhook. The flow is:
 
 1. You refund the charge in **Stripe Dashboard → Payments**.
 2. Stripe sends a refund event through the webhook.
