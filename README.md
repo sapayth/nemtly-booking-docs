@@ -85,6 +85,35 @@ Nemtly Booking includes, with no paid add-ons:
 - [Common Issues](troubleshooting/common-issues.md)
 - [Payments Not Confirming](troubleshooting/payments-not-confirming.md)
 
+## Changelog
+
+### 2.7.0
+
+* New - Coupons at checkout
+* New - Site-wide tax rate
+* New - Deposits, with an emailed link to pay the balance
+* New - Record payments taken at the venue
+* New - Refunds on cancellation, and manual refunds
+* New - PDF invoices for paid bookings
+* New - Google Calendar busy times block booking slots
+* New - Staff can connect their own Google Calendar
+* New - Google Meet links for online events
+* New - Staff time off
+* New - Team panel for staff and managers, outside wp-admin
+* New - "Watch how" tutorial links in the admin
+* New - Customers can cancel their own bookings
+* New - Designs for the Nemtly Events block
+* New - Event Duration block
+* Fix - Reminder emails send again
+* Fix - Group class seats are counted correctly, and the last seat can't be booked twice
+* Fix - Google Calendar connects first time and uses the chosen calendar
+* Fix - Duplicated events keep all their settings
+* Fix - The Book Now popup no longer closes on its own
+* Fix - Booking Trigger block colors and the Event Card Grid pattern
+* Fix - Tighter permission checks on the REST API
+
+Earlier releases: see the [plugin changelog](https://wordpress.org/plugins/nemtly-booking/#developers).
+
 ## Common questions
 
 - **Can I take free bookings?** Yes. Set the event price to 0 and the payment step is skipped. See [Pricing](events/pricing-free-and-paid-events.md).
